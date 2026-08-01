@@ -8,7 +8,7 @@ Bu proje, kullanıcının akademik makale araması yapabildiği (ArXiv & Semanti
 
 Ödev kapsamında **Akademik Araştırma ve Makale Yönetim Asistanı** senaryosu seçilmiştir. Sistem, dil modelinin (LLM) dış dünyaya (ArXiv API, Semantic Scholar API ve yerel SQLite Veritabanı) güvenli ve halüsinasyonsuz bir şekilde erişmesini sağlar.
 
-```mermaid
+```
 graph TD
     User([Kullanıcı / Chat UI / Cursor / Claude Desktop]) <--> LLM[LLM Engine / Ollama / Groq / OpenAI]
     LLM <--> Dispatcher[Tool Call & MCP Dispatcher]
